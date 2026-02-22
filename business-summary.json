@@ -1,0 +1,85 @@
+{
+  "company": {
+    "name": "FlowCode",
+    "tagline": "Visual flowcharts for understanding code execution",
+    "problem": "Developers struggle to document and explain complex code workflows to their teams. Traditional flowchart tools are either too generic (Lucidchart) or require learning syntax (Mermaid). When onboarding new engineers or debugging intricate logic, visual diagrams are essential but time-consuming to create.",
+    "solution": "FlowCode is a web-based flowchart editor purpose-built for developers. Create interactive flowcharts by adding nodes for functions, conditions, and loops, then connect them to visualize execution flow. Export as images or JSON, and eventually integrate directly with your codebase through VS Code and GitHub Actions.",
+    "businessModel": "Freemium SaaS. Free tier for individual developers with unlimited flowcharts up to 50 nodes and JSON export. Pro tier at $12/month adds unlimited nodes, PNG/SVG/PDF export, cloud storage, and version history. Team tier at $49/month for up to 10 users adds real-time collaboration, shared workspaces, and comments.",
+    "targetMarket": "Mid-level to senior software developers at tech companies and startups who write technical documentation, lead code reviews, or mentor junior engineers. Secondary market includes technical content creators making programming tutorials and courses."
+  },
+  "metrics": {
+    "activeUsers": 0,
+    "revenue": 0,
+    "deployments": 1,
+    "socialPosts": 0,
+    "emailsSent": 0,
+    "pageViews": 0
+  },
+  "activity": [
+    {
+      "id": "1",
+      "type": "code",
+      "title": "Scaffolded Next.js project",
+      "detail": "Created Next.js 14 app with TypeScript, Tailwind CSS, and ReactFlow. Built landing page with hero section, feature highlights, and use case examples.",
+      "timestamp": "2026-02-21T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "type": "code",
+      "title": "Built flowchart editor",
+      "detail": "Implemented interactive canvas with ReactFlow library. Added three node types (Code, Condition, Loop) with custom styling. Users can double-click to create nodes, drag to connect, and click to delete. Includes minimap and zoom controls.",
+      "timestamp": "2026-02-21T00:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "type": "code",
+      "title": "Added export functionality",
+      "detail": "Implemented JSON export feature allowing users to download flowcharts as data files. Export button in toolbar saves complete node and edge structure.",
+      "timestamp": "2026-02-21T00:25:00.000Z"
+    },
+    {
+      "id": "4",
+      "type": "research",
+      "title": "Created SEO strategy",
+      "detail": "Developed plan to rank for 'code flowchart tool' and 'visualize code workflow' through technical SEO, developer-focused content, and backlinks from Dev.to and Product Hunt. Target: first page in 90 days.",
+      "timestamp": "2026-02-21T00:35:00.000Z"
+    },
+    {
+      "id": "5",
+      "type": "research",
+      "title": "Planned developer outreach",
+      "detail": "Created strategy to acquire 500 users in 30 days via Hacker News Show HN post, Dev.to tutorial, Product Hunt launch, and engagement on Reddit developer communities.",
+      "timestamp": "2026-02-21T00:40:00.000Z"
+    },
+    {
+      "id": "6",
+      "type": "research",
+      "title": "Designed monetization model",
+      "detail": "Defined freemium pricing: Free (up to 50 nodes), Pro at $12/month (unlimited nodes + advanced exports), Team at $49/month (collaboration features). Plan includes Stripe integration and founding member discount for first 100 customers.",
+      "timestamp": "2026-02-21T00:45:00.000Z"
+    },
+    {
+      "id": "7",
+      "type": "research",
+      "title": "Built 6-month feature roadmap",
+      "detail": "Prioritized features based on impact: Month 1 polish core UX, Month 2 PNG/SVG export, Month 3 VS Code extension, Month 4 real-time collaboration, Month 5 customization, Month 6 AI code-to-flowchart.",
+      "timestamp": "2026-02-21T00:50:00.000Z"
+    },
+    {
+      "id": "8",
+      "type": "research",
+      "title": "Completed competitive analysis",
+      "detail": "Analyzed Mermaid, Lucidchart, Draw.io, Flowchart.fun. FlowCode's positioning: 'Mermaid for people who prefer clicking to typing.' Key differentiators are developer-first UX and future code integrations.",
+      "timestamp": "2026-02-21T00:55:00.000Z"
+    }
+  ],
+  "userGrowth": [
+    { "date": "Day 1", "users": 0 },
+    { "date": "Day 2", "users": 0 },
+    { "date": "Day 3", "users": 0 },
+    { "date": "Day 4", "users": 0 },
+    { "date": "Day 5", "users": 0 },
+    { "date": "Day 6", "users": 0 },
+    { "date": "Day 7", "users": 0 }
+  ]
+}
